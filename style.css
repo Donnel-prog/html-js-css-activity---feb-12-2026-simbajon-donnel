@@ -1,0 +1,161 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fcfcfc;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.Navbar {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.Navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+z
+.Navbar__logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.Navbar__links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.Navbar__links a {
+    text-decoration: none;
+    color: #222;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.Navbar__links a:hover {
+    color: #777;
+}
+
+
+
+.Hero {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.Hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.Hero p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+
+.button {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background: #444;
+}
+
+
+.MainLayout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    padding: 80px 0;
+}
+
+
+
+.Feature {
+    margin-bottom: 40px;
+}
+
+.Feature h2 {
+    margin-bottom: 10px;
+}
+
+
+.Sidebar {
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+
+.Footer {
+    border-top: 1px solid #eee;
+    padding: 30px 0;
+    background: #fafafa;
+    margin-top: 60px;
+}
+
+.Footer__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.Footer__links {
+    display: flex;
+    gap: 20px;
+}
+
+.Footer__links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.Footer__links a:hover {
+    color: #222;
+}
+
+
+
+@media (max-width: 768px) {
+    .MainLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .Navbar .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .Footer__content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}

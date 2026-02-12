@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f4f7f9;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+.Navbar {
+    background: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.Navbar .container {
+    max-width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Navbar__logo {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.Navbar__links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.Navbar__links a {
+    text-decoration: none;
+    color: #555;
+    transition: 0.3s ease;
+}
+
+.Navbar__links a:hover {
+    color: #000;
+}
+
+.Navbar__links .active {
+    color: #000000;
+}
+
+
+.Contact {
+    padding: 120px 0;
+    text-align: center;
+}
+
+.Contact__title {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.Contact__subtitle {
+    color: #666;
+    margin-bottom: 50px;
+}
+
+
+.Contact__form {
+    background: #ffffff;
+    padding: 40px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.Form__group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.Form__group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.Form__group input,
+.Form__group select,
+.Form__group textarea {
+    padding: 12px;
+    
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.Form__group input:focus,
+.Form__group select:focus,
+.Form__group textarea:focus {
+    outline: none;
+    border-color: #000000;
+}
+
+
+.Contact__btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #000000;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.Contact__btn:hover {
+    background: #000000;
+}
+
+
+@media (max-width: 600px) {
+    .Contact__form {
+        padding: 25px;
+    }
+}

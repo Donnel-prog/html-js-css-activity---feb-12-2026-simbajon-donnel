@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - MyLogo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+
+    <nav class="Navbar">
+        <div class="container">
+            <div class="Navbar__logo">MyLogo</div>
+            <ul class="Navbar__links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="Service.html">Services</a></li>
+                <li><a class="active" href="Contacts.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="Contact">
+        <div class="container">
+
+            <h2 class="Contact__title">Get In Touch</h2>
+            <p class="Contact__subtitle">
+                Have questions or ready to book? Send us a message.
+            </p>
+
+            <form class="Contact__form">
+
+                <div class="Form__group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="Form__group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="Form__group">
+                    <label for="service">Select Service</label>
+                    <select id="service">
+                        <option>Home Cleaning</option>
+                        <option>Office Cleaning</option>
+                        <option>Deep Cleaning</option>
+                    </select>
+                </div>
+
+                <div class="Form__group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message..."></textarea>
+                </div>
+
+                <button type="submit" class="Contact__btn">Send Message</button>
+
+            </form>
+
+        </div>
+    </section>
+ <script sr="contactform.js"></script>
+</body>
+</html>
