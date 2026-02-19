@@ -1,73 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="Navbar">
+        <div class="container">
+            <div class="Navbar__logo">Portfolio</div>
+            <ul class="Navbar__links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="Service.html">Services</a></li>
+                <li><a href="Contacts.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Minimal Website</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <nav class="Navbar">
-            <div class="container">
-                <div class="Navbar__logo">MyLogo</div>
-
-                <ul class="Navbar__links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="Service.html">Services</a></li>
-                    <li><a href="Contacts.html">Contact</a></li>
-                </ul>
+    <header class="Hero">
+        <div class="container Hero__content">
+            <div class="Hero__image-wrapper">
+                <img src="Pictures/2.jpg" alt="Hero Image" class="Hero_dev__image">
             </div>
-        </nav>
-
-       
-        <header class="Hero">
-            <div class="container Hero__content">
-                <h1>Hello World</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="Hero__text">
+                <h1>Donnel L. Simbajon</h1>
+                <p>I’m a software developer who spends most days turning ideas into working 
+                    code and fixing bugs that pop up along the way. I love the moment when
+                    everything finally runs smoothly after hours of problem-solving.Even 
+                    though it can be challenging, building apps that help people makes it
+                    all worth it.</p>
                 <a href="learning.html" class="button" id="learnMoreBtn">Learn More</a>
             </div>
-        </header>
+        </div>
+    </header>
 
-          
-        <main class="container MainLayout">
+    <main class="container MainLayout">
+        <div class="MainContent">
             <section class="Features">
                 <div class="Feature">
-                    <h2>Feature One</h2>
-                    <p>Minimal clean feature description.</p>
+                    <h2>Frontend design</h2>
+                    <p>I focuses on what users see and interact with, like the layout, buttons, and 
+                        navigation. It is built using technologies like HTML, CSS, and JavaScript to 
+                        create smooth and responsive pages. Good frontend design makes the website 
+                        easy to use, visually appealing, and fast.</p>
+                    <div class="Hero__image-wrapper1">
+                        <img src="Pictures/front-end-developer.jpg" alt="Feature Image" class="Hero_dev__image1">
+                    </div>
                 </div>
-
                 <div class="Feature">
-                    <h2>Feature Two</h2>
-                    <p>Another clean feature block.</p>
+                    <h2>Backend design</h2>
+                    <p>I handles the server-side logic that runs behind the scenes. It processes user
+                       requests, manages authentication, and connects the frontend to the database. 
+                       Good backend design ensures the system is secure, reliable, and scalable.</p>
+                    <div class="Hero__image-wrapper1">
+                        <img src="Pictures/backend.jpg" alt="Feature Image" class="Hero_dev__image1">
+                    </div>
                 </div>
             </section>
 
-            <aside class="Sidebar">
-                <h3>Side Content</h3>
-                <p>Minimal supporting content.</p>
-            </aside>
-        <article>
-            <h2>Article Title</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.  voluptate.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
-            <p>Lorem ipsum dolor sit amet consectetur .</p>
-        </article>
-        </main>
+            <article class="MainArticle">
+                <h2>About My Work</h2>
+                <p>spend your days working hard to get tasks done and solve problems as they come up. 
+                   You stay focused even when the work gets challenging, and you always push through 
+                   to finish what you started. At the end of the day, you feel proud knowing your 
+                   work makes a difference.</P>
+        </div>
 
-        <footer class="Footer">
-            <div class="container Footer__content">
-                <p>© 2026 MyLogo. All rights reserved.</p>
-                <div class="Footer__links">
-                    <a href="#">Privacy</a>
-                    <a href="#">Terms</a>
-                    <a href="#">Contact</a>
-                </div>
+        <aside class="Sidebar">
+            <h3>Database design</h3>
+            <p>I structure of how data is stored, organized, and related to each other. It uses
+               tables, keys, and relationships to keep data accurate and easy to retrieve. Good 
+               database design improves performance and prevents data duplication or errors.</p>
+            <div class="Hero__image-wrapper1">
+                <img src="Pictures/image.png" alt="Sidebar Image" class="Hero_dev__image1">
             </div>
-        </footer>
-        <script src="script.js"></script>
-    </body>
-    </html>
+        </aside>
+    </main>
+
+    <footer class="Footer">
+        <div class="container Footer__content">
+            <p>© 2026 Portfolio. All rights reserved.</p>
+            <div class="Footer__links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
