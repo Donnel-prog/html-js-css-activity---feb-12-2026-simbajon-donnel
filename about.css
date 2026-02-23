@@ -1,126 +1,104 @@
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: #f4f7f9;
-    color: #1a1a1a;
-    line-height: 1.6;
-}
-
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-
-
+/* About page — inherits global styles from style.css */
 
 .About {
-    padding: 80px 0 40px;
-    background: white;
+    padding: 80px 0 64px;
+    background: #ffffff;
 }
 
 .About__content {
     display: flex;
-    align-items: center;
-    gap: 60px;
+    align-items: flex-start;
+    gap: 72px;
 }
 
 .About__image {
-    flex: 0 0 400px;
+    flex: 0 0 340px;
 }
 
 .About__image img {
     width: 100%;
-    height: 480px;
-    border-radius: 16px;
+    height: 440px;
+    border-radius: 4px;
     object-fit: cover;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    filter: grayscale(8%);
 }
 
 .About__text {
     flex: 1;
+    padding-top: 8px;
 }
 
 .About__subtitle {
-    font-size: 2.2rem;
-    margin-bottom: 24px;
+    font-size: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 28px;
     color: #111;
 }
 
 .About__description {
     margin-bottom: 16px;
     color: #555;
-    font-size: 1.05rem;
-    line-height: 1.7;
+    font-size: 15px;
+    line-height: 1.75;
 }
 
-/* Info Section */
+/* ── Info cards ── */
 .Info {
-    padding: 60px 0 80px;
-    background: #fcfcfc;
+    padding: 64px 0 80px;
+    background: #fafafa;
+    border-top: 1px solid #ebebeb;
 }
 
 .Info__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    border: 1px solid #ebebeb;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #ebebeb;
 }
 
 .Info__card {
-    padding: 30px;
-    background: white;
-    border-radius: 12px;
-    border: 1px solid #eee;
-    text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 36px 28px;
+    background: #fff;
+    text-align: left;
+    transition: background 0.2s;
 }
 
 .Info__card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    background: #fafafa;
 }
 
 .Info__card h3 {
-    font-size: 1.4rem;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
     margin-bottom: 12px;
     color: #111;
 }
 
 .Info__card p {
     color: #666;
-    font-size: 0.95rem;
-    line-height: 1.6;
+    font-size: 14px;
+    line-height: 1.65;
 }
 
 @media (max-width: 768px) {
     .About__content {
         flex-direction: column;
-        gap: 35px;
+        gap: 36px;
     }
 
     .About__image {
         flex: none;
         width: 100%;
-        max-width: 400px;
     }
 
     .About__image img {
-        height: 400px;
-    }
-
-    .About__text {
-        text-align: left;
-    }
-
-    .About__subtitle {
-        font-size: 1.8rem;
+        height: 300px;
     }
 
     .Info__grid {
